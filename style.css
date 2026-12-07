@@ -367,3 +367,13 @@ caption { text-align: left; font-weight: 800; padding: 0 0 6px; }
   .site-header, .skip, .site-footer nav, .cta-band, .hero-media { display: none; }
   .card, .faq details, .plan, .trust-item { box-shadow: none; border: 1px solid #ccc; }
 }
+
+/* Tamsi at a glance (Help page): the plain facts table, also published as /llms.txt */
+.facts { width: 100%; border-collapse: collapse; margin-top: 8px; }
+.facts th, .facts td { text-align: left; vertical-align: top; padding: 10px 12px 10px 0; border-top: 1px solid var(--rule); }
+.facts tr:first-child th, .facts tr:first-child td { border-top: 0; }
+.facts th { width: 32%; font-weight: 700; }
+@media (max-width: 560px) {
+  .facts th, .facts td { display: block; width: auto; padding: 4px 0; }
+  .facts th { padding-top: 12px; }
+}
